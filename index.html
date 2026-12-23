@@ -46,6 +46,7 @@
         </div>
 
         <button id="startBtn" class="primary-btn">Start Game</button>
+        <button id="howToSetup" class="how-link">How To Play</button>
       </div>
 
       <div class="credit">Azmat Ali</div>
@@ -57,6 +58,7 @@
         <div id="players-bar"></div>
         <div id="turn-indicator"></div>
         <div id="bag-count">Tiles left: 100</div>
+        <button id="howToBtn" class="how-link">How To Play</button>
       </header>
 
       <div id="board-wrap">
@@ -94,6 +96,23 @@
         <h2 id="gameOverTitle">Game Over</h2>
         <div id="gameOverScores" class="score-list"></div>
         <button id="gameOverNewBtn" class="primary-btn">Play New Game</button>
+      </div>
+    </div>
+
+    <!-- ============ HOW TO PLAY ============ -->
+    <div id="how-to-play" class="overlay" hidden>
+      <div class="overlay-card howto">
+        <h2>How To Play</h2>
+        <ul class="howto-list">
+          <li><b>Goal:</b> score the most points by forming words on the board.</li>
+          <li>Tap a tile, then tap squares to place a word in a straight line (across or down). Press <b>Play</b>.</li>
+          <li>First word must cover the center ★; every later word must touch existing tiles.</li>
+          <li><b>DL / TL</b> double / triple a letter; <b>DW / TW</b> double / triple the whole word.</li>
+          <li>Use all 7 tiles in one turn for a <b>+50 bingo</b>.</li>
+          <li><b>Blank</b> = any letter (0 points) — tap it to choose a letter.</li>
+          <li><b>Swap</b> trades your tiles; <b>Pass</b> skips your turn.</li>
+        </ul>
+        <button id="howToClose" class="action-btn">Got it</button>
       </div>
     </div>
 

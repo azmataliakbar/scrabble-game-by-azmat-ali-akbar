@@ -899,4 +899,8 @@ $('gameOverNewBtn').addEventListener('click', () => {
   gameEl.hidden = true;
 });
 
+$('howToSetup').addEventListener('click', () => { $('how-to-play').hidden = false; });
+$('howToBtn').addEventListener('click', () => { $('how-to-play').hidden = false; });
+$('howToClose').addEventListener('click', () => { $('how-to-play').hidden = true; });
+
 window.addEventListener('resize', () => { if (state && !gameEl.hidden) updateBoardMetrics(); });

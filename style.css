@@ -301,6 +301,37 @@ html, body {
 }
 .overlay-card h2 { margin: 0 0 14px; font-size: 1.3rem; }
 
+/* ---------- How To Play link ---------- */
+.how-link {
+  background: none;
+  border: none;
+  color: #ffd76e;
+  font-size: .82rem;
+  font-weight: 600;
+  text-decoration: underline;
+  cursor: pointer;
+  padding: 6px;
+  letter-spacing: .3px;
+  align-self: center;
+}
+.how-link:hover { color: #fff; }
+.how-link:active { opacity: .7; }
+
+/* ---------- How-to modal ---------- */
+.howto { text-align: left; max-width: 400px; }
+.howto h2 { text-align: center; }
+.howto-list {
+  margin: 0 0 16px;
+  padding-left: 18px;
+  display: flex;
+  flex-direction: column;
+  gap: 9px;
+  font-size: .86rem;
+  line-height: 1.4;
+  color: var(--muted);
+}
+.howto-list b { color: var(--text); }
+
 .letter-grid { display: grid; grid-template-columns: repeat(7, 1fr); gap: 6px; margin-bottom: 14px; }
 .letter-grid button {
   aspect-ratio: 1 / 1;
