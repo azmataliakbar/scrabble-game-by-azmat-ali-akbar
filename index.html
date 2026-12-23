@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+<meta property="og:type" content="website" />
+<meta property="og:title" content="Scrabble — Word Game by Azmat Ali" />
+<meta property="og:description" content="A colorful, responsive Scrabble-style word game. Play solo against the computer, or hotseat with 2–4 players." />
+<meta property="og:url" content="https://azmataliakbar.github.io/scrabble-game-by-azmat-ali-akbar/" />
+<meta property="og:image" content="https://azmataliakbar.github.io/scrabble-game-by-azmat-ali-akbar/scr1.png" />
+<meta property="og:image:width" content="700" />
+<meta property="og:image:height" content="698" />
+<meta property="og:image:alt" content="Scrabble game board" />
+<meta name="twitter:card" content="summary_large_image" />
+<meta name="twitter:title" content="Scrabble — Word Game by Azmat Ali" />
+<meta name="twitter:description" content="A colorful, responsive Scrabble-style word game. Play solo against the computer, or hotseat with 2–4 players." />
+<meta name="twitter:image" content="https://azmataliakbar.github.io/scrabble-game-by-azmat-ali-akbar/scr1.png" />
+<title>Scrabble — Word Game</title>
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Poppins:wght@400;600;700;800&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div id="app">
+
+    <!-- ============ SETUP ============ -->
+    <section id="setup" class="screen">
+      <h1 class="title">Scrabble</h1>
+      <p class="subtitle">A colorful word-building game</p>
+
+      <div class="setup-card">
+        <label class="setup-label">Players</label>
+        <div class="opt-row" id="player-opts">
+          <button class="opt-btn" data-players="1">1 (vs AI)</button>
+          <button class="opt-btn selected" data-players="2">2</button>
+          <button class="opt-btn" data-players="3">3</button>
+          <button class="opt-btn" data-players="4">4</button>
+        </div>
+
+        <label class="setup-label">Board size</label>
+        <div class="opt-row" id="size-opts">
+          <button class="opt-btn" data-size="15">15 × 15</button>
+          <button class="opt-btn selected" data-size="11">11 × 11</button>
+          <button class="opt-btn" data-size="9">9 × 9</button>
+        </div>
+
+        <button id="startBtn" class="primary-btn">Start Game</button>
+      </div>
+
+      <div class="credit">Azmat Ali</div>
+    </section>
+
+    <!-- ============ GAME ============ -->
+    <section id="game" class="screen" hidden>
+      <header id="topbar">
+        <div id="players-bar"></div>
+        <div id="turn-indicator"></div>
+        <div id="bag-count">Tiles left: 100</div>
+      </header>
+
+      <div id="board-wrap">
+        <div id="board" aria-label="Scrabble board"></div>
+      </div>
+
+      <div id="hint" class="hint">Tap a tile, then tap a square. Build a word and press Play.</div>
+
+      <div id="rack"></div>
+
+      <div id="controls">
+        <button id="playBtn" class="action-btn play">Play</button>
+        <button id="swapBtn" class="action-btn">Swap</button>
+        <button id="passBtn" class="action-btn">Pass</button>
+        <button id="newGameBtn" class="action-btn new">New Game</button>
+      </div>
+
+      <div id="message" class="message"></div>
+
+      <div class="credit">Azmat Ali</div>
+    </section>
+
+    <!-- ============ LETTER PICKER (for blank tiles) ============ -->
+    <div id="letter-picker" class="overlay" hidden>
+      <div class="overlay-card">
+        <h2>Choose a letter for your blank tile</h2>
+        <div id="letter-grid" class="letter-grid"></div>
+        <button id="letterCancel" class="action-btn">Cancel</button>
+      </div>
+    </div>
+
+    <!-- ============ GAME OVER ============ -->
+    <div id="game-over" class="overlay" hidden>
+      <div class="overlay-card">
+        <h2 id="gameOverTitle">Game Over</h2>
+        <div id="gameOverScores" class="score-list"></div>
+        <button id="gameOverNewBtn" class="primary-btn">Play New Game</button>
+      </div>
+    </div>
+
+  </div>
+
+  <script src="words.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
